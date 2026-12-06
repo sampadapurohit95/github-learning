@@ -15,4 +15,4 @@ I am learning Git and GitHub from scratch.
 
 ## Progress
 Lesson 1 - Repository created.
-Learning Git with hands-on practice
+Learning Git with hands-on practice2
